@@ -1,13 +1,13 @@
 # Hi, I'm Ankush Kumar 👋
 
-💻 Ruby on Rails Developer with 4+ years of experience building scalable web applications and RESTful APIs.
+💻 Ruby on Rails Developer with 5+ years of experience building scalable web applications and RESTful APIs.
 🚀 Passionate about clean code, backend architecture, and performance optimization.
 
 ---
 
 ## 🧑‍💼 About Me
 
-* 🔹 4 years 8 months experience in software development
+* 🔹 5+ years experience in software development
 * 🔹 Specialized in **Ruby on Rails** and backend systems
 * 🔹 Experience in **REST API development, CI/CD, and automated testing (RSpec)**
 * 🔹 Strong database knowledge: PostgreSQL & MySQL
